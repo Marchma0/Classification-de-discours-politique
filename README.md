@@ -9,7 +9,7 @@ Nous avons testé à la fois des méthodes classiques (**Bag-of-Words, TF-IDF, N
 
 ---
 
-## 🔍 Résumé du projet
+## Résumé du projet
 
 Le projet se découpe en plusieurs étapes :
 
@@ -63,3 +63,4 @@ Projet_TAL/
 └── rapport/
 
     └── Projet_TAL.pdf
+
