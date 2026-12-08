@@ -1,0 +1,22 @@
+# Données (à télécharger, voir le README)
+movies1000/
+movies1000_prep/
+AFDpresidentutf8/
+AFDpresidentutf8.zip
+datasets/
+test_texts/
+test_texts_prep/
+test.txt
+corpus.tache1.test.utf8.txt
+
+# Modèles et sorties
+bert_model*/
+*.zip
+results/
+results.txt
+preds.txt
+predictions.txt
+
+.ipynb_checkpoints/
+__pycache__/
+.venv/

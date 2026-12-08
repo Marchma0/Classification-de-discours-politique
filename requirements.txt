@@ -1,0 +1,15 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+imbalanced-learn
+nltk
+spacy
+wordcloud
+tqdm
+torch
+tensorflow
+transformers
+datasets
+gdown
+jupyter
